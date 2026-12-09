@@ -1,3 +1,5 @@
+[English](kernel-coverage.en.md) | 中文
+
 # Kindle 全机型 × 固件 × 内核：binder / uinput / zram 覆盖表
 
 更新：2026-12-08。这些模块随 [VeraDroid](https://github.com/xyc0677/veradroid) / [VeraDroid Mini](https://github.com/xyc0677/veradroid-mini) 下发，源码与编译办法见这两个仓库。
@@ -18,7 +20,7 @@
 | 3.0.35 | PW2、KT2（≤5.12.2.2）、Voyage（≤5.13.6）、PW3、Oasis 1（≤5.16.2.1.1） | 无 | 没有 MODVERSIONS，只认 vermagic。5.7 – 5.11 的配置与参考配置一致；5.6.x（无 DYNAMIC_DEBUG）和 PW2 5.4.x（无 PREEMPT）本次单独编了 `boot/kmod/3.0.35-lab126/{kv-565,pw2-5451}`。`binder.ko`（PW3 配置）/ `binder-compatbrk.ko`（开了 `COMPAT_BRK` 的内核：Voyage 全部、PW2 / KT2 / PW3 / Oasis 1 的 5.12.1 – 5.13.7），kmod.sh 按 `/proc/config.gz` 选。离线包里已有。 |
 | 3.10.53 | **KT3 全部固件（5.8.2.1 – 5.16.2.1.1，44 个）** | 无（也没有 uinput / zram / 命名空间） | **本次新编** `boot/kmod/3.10.53-lab126/kt3-5162/{binder,uinput,zram}.ko`。43 个内核配置完全相同（5.8.2.1 只多 IPv6），无 MODVERSIONS。 |
 | 4.1.15 | PW4、KT4、Oasis 2、Oasis 3 | 无（也没有 uinput；5.16 前没有 zram） | 开了 MODVERSIONS：每个导入符号的 CRC 都要和内核一致，按“配置 + 全部导出 CRC”分组，每组一套，`uname-v` 精确匹配。 |
-| 4.9.77 / 5.10 / 5.15.41 / 6.6.77 | PW5、KT5、KT6、PW6、Colorsoft、Scribe 系列、PW7、KT7 | **有**（`ANDROID_BINDER_IPC=y`，binder / hwbinder / vndbinder 或 binderfs） | 不需要模块。PW5 的 29 个固件内核此前已逐个核对（`docs/k49-oldfw.md`）；诊断里 4.9 / 5.15 / 6.6 都有大量开机完成记录。 |
+| 4.9.77 / 5.10 / 5.15.41 / 6.6.77 | PW5、KT5、KT6、PW6、Colorsoft、Scribe 系列、PW7、KT7 | **有**（`ANDROID_BINDER_IPC=y`，binder / hwbinder / vndbinder 或 binderfs） | 不需要模块。PW5 的 29 个固件内核此前已逐个核对；诊断里 4.9 / 5.15 / 6.6 都有大量开机完成记录。 |
 
 ## 需要说明的几点
 
@@ -26,7 +28,7 @@
    `put_user/get_user` 改走 `copy_to/from_user`（亚马逊改了 `__put_user_N` 的调用约定）。早期手工放的模块 BINDER_VERSION 一直返回 -22，正是这个原因。结构体偏移用 `fieldcmp.py` 对 21 个固件内核逐个核对，binder 用到的字段全部一致。
 2. **4.1.15 的 5.12.2 – 5.12.4**：亚马逊这三个版本的 GPL 包里放的是同一份更旧的源码，编出来与内核差 1750 个 CRC（全在网络结构上）。
    binder 只因类型闭包被牵连到 3 个导入符号（`task_tgid_nr_ns`、`task_active_pid_ns`、`set_user_nice`）：先用 `fieldcmp.py` 核对 binder
-   用到的 task_struct / files_struct / mm / vma 偏移全部一致，再只把这 3 个符号的 CRC 换成设备值（只改这 3 个符号的 CRC）；
+   用到的 task_struct / files_struct / mm / vma 偏移全部一致，再只把这 3 个符号的 CRC 换成设备值；
    uinput 不用改。这三套（`pw4-5124`、`oa2-5123`、`oa2-5124`）都在对应固件的模拟器上加载并通过 bindertest。
 3. **Oasis 1** 的内核是 2G/2G 地址划分（`VMSPLIT_2G`），其余差别是驱动；binder 里的虚实地址换算走 p2v 运行时修补、用户空间边界走运行时
    addr_limit，不受影响。真机证据：5.16.2.1.1 上 24 份诊断全部加载成功、开机完成。
@@ -422,7 +424,7 @@
 | KT4（入门款 2019） | 5.12.1 | 4.1.15 | `#1 SMP PREEMPT Sat Jun 29 10:24:43 UTC 2019` | 本次新编：4.1.15/kt4-5121（亚马逊源码，全部 CRC 与设备一致） | 需真机验证（CRC 已逐个核对） |
 | KT4（入门款 2019） | 5.11.2 | 4.1.15 | `#1 SMP PREEMPT Wed May 22 22:05:28 UTC 2019` | 本次新编：4.1.15/kt4-5121（亚马逊源码，全部 CRC 与设备一致） | 需真机验证（CRC 已逐个核对） |
 | KT4（入门款 2019） | 5.11.1 | 4.1.15 | `#1 SMP PREEMPT Wed Mar 20 02:00:34 UTC 2019` | 本次新编：4.1.15/kt4-5121（亚马逊源码，全部 CRC 与设备一致） | 需真机验证（CRC 已逐个核对） |
-| Oasis 3 | 5.18.3 | 4.1.15 | `#1 SMP PREEMPT Thu Apr 24 01:42:55 UTC 2025` | 本次追加：4.1.15/ko3-5182（推断：亚马逊没有公开 5.18.3 固件，CRC 无法逐个核对；5.18.1、5.18.2、5.18.2.1.1 三个内核 config 和全部 8200 个导出 CRC 完全相同，5.18.3 的内核编译日期落在其间。CRC 对不上时 insmod 会直接拒绝，不会带病加载） | 需真机验证（用户诊断 mgr-08GL） |
+| Oasis 3 | 5.18.3 | 4.1.15 | `#1 SMP PREEMPT Thu Apr 24 01:42:55 UTC 2025` | 本次追加：4.1.15/ko3-5182（推断：亚马逊没有公开 5.18.3 固件，CRC 无法逐个核对；5.18.1、5.18.2、5.18.2.1.1 三个内核 config 和全部 8200 个导出 CRC 完全相同，5.18.3 的内核编译日期落在其间。CRC 对不上时 insmod 会直接拒绝，不会带病加载） | 需真机验证（有用户报告过这个固件） |
 | Oasis 3 | 5.18.2.1.1 | 4.1.15 | `#1 SMP PREEMPT Fri Jul 17 06:31:29 UTC 2026` | 已有：4.1.15/ko3-5182 | 真机：77 份诊断里模块已加载、78 份开机完成 |
 | Oasis 3 | 5.18.2 | 4.1.15 | `#1 SMP PREEMPT Thu Apr 10 01:17:06 UTC 2025` | 已有：4.1.15/ko3-5182 | 真机：5 份诊断里模块已加载、4 份开机完成 |
 | Oasis 3 | 5.18.1 | 4.1.15 | `#1 SMP PREEMPT Fri Mar 14 08:44:30 UTC 2025` | 本次追加：4.1.15/ko3-5182（config 和全部导出 CRC 与套件内核相同） | 需真机验证（CRC 已逐个核对） |

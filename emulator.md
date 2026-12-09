@@ -1,3 +1,5 @@
+[English](emulator.en.md) | 中文
+
 # 用模拟器测全部 Kindle 机型
 
 我们用开源的 [katadelos/eink-emulator](https://github.com/katadelos/eink-emulator)（QEMU）跑真实的 Kindle 固件。它不附带固件，固件要自己从亚马逊下载。这里只记录我们的用法，不分发任何固件、系统盘或内核文件。

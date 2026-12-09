@@ -1,3 +1,5 @@
+[English](ux-findings.en.md) | 中文
+
 # 用户诊断里的体验统计（2026-12）
 
 数据来自 VeraDroid / VeraDroid Mini 用户自愿上传的诊断包，共约 850 份。这里只公开聚合后的数字，不公开任何原始日志、序列号或网络信息。

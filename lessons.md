@@ -1,3 +1,5 @@
+[English](lessons.en.md) | 中文
+
 # 在老 Kindle 上跑 Android 7.1：踩过的坑和结论
 
 这些结论来自 VeraDroid / VeraDroid Mini 在 PW2 到 PW7、KT2 到 KT7、Voyage、Oasis 1–3 上的适配，以及用户诊断的统计和模拟器复现。大部分与具体产品无关，任何想在老 Kindle 上跑东西的人都可以参考。
