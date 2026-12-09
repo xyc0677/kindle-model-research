@@ -1,0 +1,2332 @@
+{
+ "ko3": {
+  "diagnostics": 101,
+  "memtotal_mb": {
+   "median": 482,
+   "min": 482,
+   "max": 482,
+   "n": 85
+  },
+  "memavail_mb_android_running": {
+   "median": 149,
+   "min": 80,
+   "max": 285,
+   "n": 65
+  },
+  "swap_mb": {
+   "median": 255,
+   "min": 255,
+   "max": 383,
+   "n": 65
+  },
+  "squashfs_mounts": {
+   "median": 16,
+   "min": 16,
+   "max": 30,
+   "n": 65
+  },
+  "mmc_partitions": {
+   "median": 0,
+   "min": 0,
+   "max": 0,
+   "n": 65
+  },
+  "rootfs": {
+   "ext3 (ro)": 65
+  },
+  "fs:/var": {
+   "tmpfs": 65
+  },
+  "fs:/var/local": {
+   "ext3": 65
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 65
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 65
+  },
+  "size:/": {
+   "493.6M": 65
+  },
+  "size:/var": {
+   "64.0M": 65
+  },
+  "size:/var/local": {
+   "975.9M": 56,
+   "231.9M": 9
+  },
+  "size:/mnt/base-us": {
+   "27.3G": 63,
+   "6.2G": 11,
+   "6.1G": 2
+  },
+  "size:/mnt/us": {
+   "27.3G": 56,
+   "6.2G": 7,
+   "6.1G": 2
+  },
+  "fb_geom": {
+   "1264x1680 8bpp": 76
+  },
+  "touch": {
+   "/dev/input/event8 1264x1680": 76
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "binder": 65,
+    "uinput": 65,
+    "bcmdhd": 65,
+    "usb_f_mass_storage": 65,
+    "libcomposite": 65,
+    "configfs": 65,
+    "cyttsp5_i2c": 65,
+    "bma2x2": 65,
+    "bstclass": 65,
+    "als1_max44009": 65,
+    "als_max44009": 65,
+    "falcon": 65,
+    "mxc_epdc_v2_fb": 65,
+    "g_mass_storage": 63,
+    "kolo_binder": 6,
+    "kolo_ashmem": 6,
+    "usb_f_ecm": 2,
+    "g_ether": 2,
+    "usb_f_rndis": 2,
+    "u_ether": 2
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 65,
+    "rootfs": 65,
+    "ramfs": 65,
+    "bdev": 65,
+    "proc": 65,
+    "cgroup": 65,
+    "tmpfs": 65,
+    "devtmpfs": 65,
+    "debugfs": 65,
+    "securityfs": 65,
+    "sockfs": 65,
+    "pipefs": 65,
+    "rpc_pipefs": 65,
+    "devpts": 65,
+    "ext3": 65,
+    "ext2": 65,
+    "ext4": 65,
+    "cramfs": 65,
+    "squashfs": 65,
+    "vfat": 65,
+    "nfs": 65,
+    "nfs4": 65,
+    "jffs2": 65,
+    "autofs": 65,
+    "fuseblk": 65,
+    "fuse": 65,
+    "fusectl": 65,
+    "pstore": 65,
+    "ubifs": 65,
+    "configfs": 65
+   }
+  },
+  "cores": {
+   "2": 64,
+   "1": 1
+  },
+  "hw": {
+   "Freescale i.MX7 Dual (Device Tree)": 65
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 65
+  },
+  "ro.sf.lcd_density": {
+   "300": 65
+  },
+  "fl_max": {
+   "24": 47
+  },
+  "warmth": {
+   "yes": 49
+  },
+  "powerd_keys": {
+   "defer_suspend": 13,
+   "suspend_grace": 13,
+   "prevent_screen_saver": 13,
+   "drive_mode_state": 13
+  },
+  "powerd_state": {
+   "Active": 13
+  }
+ },
+ "ks3": {
+  "diagnostics": 6,
+  "memtotal_mb": {
+   "median": 1821.0,
+   "min": 1821,
+   "max": 1822,
+   "n": 6
+  },
+  "memavail_mb_android_running": {
+   "median": 1032.5,
+   "min": 614,
+   "max": 1126,
+   "n": 6
+  },
+  "swap_mb": {
+   "median": 767.0,
+   "min": 767,
+   "max": 767,
+   "n": 6
+  },
+  "squashfs_mounts": {
+   "median": 22.0,
+   "min": 21,
+   "max": 22,
+   "n": 6
+  },
+  "emmc_gb": {
+   "median": 58.0,
+   "min": 29,
+   "max": 58,
+   "n": 6
+  },
+  "mmc_partitions": {
+   "median": 13.0,
+   "min": 13,
+   "max": 13,
+   "n": 6
+  },
+  "rootfs": {
+   "ext2 (ro)": 6
+  },
+  "fs:/var": {
+   "tmpfs": 6
+  },
+  "fs:/var/local": {
+   "ext4": 6
+  },
+  "fs:/mnt/base-us": {
+   "ext4": 6
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 12
+  },
+  "size:/": {
+   "1.2G": 6
+  },
+  "size:/var": {
+   "128.0M": 6
+  },
+  "size:/var/local": {
+   "973.4M": 6
+  },
+  "size:/mnt/base-us": {
+   "52.2G": 5,
+   "23.4G": 1
+  },
+  "size:/mnt/us": {
+   "52.2G": 10,
+   "23.4G": 2
+  },
+  "fb_geom": {
+   "1986x2648 8bpp": 6
+  },
+  "touch": {
+   "/dev/input/event3 1986x2648": 6
+  },
+  "fl_max": {
+   "24": 2
+  },
+  "warmth": {
+   "no": 4,
+   "yes": 2
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 6,
+    "wlan_drv_gen4m": 6,
+    "wmt_chrdev_wifi": 6,
+    "wmt_drv": 6,
+    "connadp": 6,
+    "usb_f_fs": 6,
+    "btif_drv": 6,
+    "cfg80211": 6,
+    "libcomposite": 6,
+    "configfs": 6,
+    "pt_i2c": 6,
+    "pt": 6,
+    "wacom_i2c": 6,
+    "st_lsm6dso16is_i2c": 6,
+    "st_lsm6dso16is": 6,
+    "opt3001": 6,
+    "falcon": 6,
+    "virtual_sensor_tablet_thermal": 6,
+    "virtual_sensor_cooler_bcct": 6,
+    "virtual_sensor_thermal_sensors": 6,
+    "hwtcon": 6,
+    "hwtcon_sub": 6
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 6,
+    "tmpfs": 6,
+    "bdev": 6,
+    "proc": 6,
+    "cgroup": 6,
+    "cgroup2": 6,
+    "cpuset": 6,
+    "devtmpfs": 6,
+    "binfmt_misc": 6,
+    "debugfs": 6,
+    "tracefs": 6,
+    "securityfs": 6,
+    "sockfs": 6,
+    "bpf": 6,
+    "pipefs": 6,
+    "ramfs": 6,
+    "devpts": 6,
+    "ext3": 6,
+    "ext2": 6,
+    "ext4": 6,
+    "squashfs": 6,
+    "vfat": 6,
+    "msdos": 6,
+    "exfat": 6,
+    "fuseblk": 6,
+    "fuse": 6,
+    "fusectl": 6,
+    "virtiofs": 6,
+    "overlay": 6,
+    "incremental-fs": 6,
+    "f2fs": 6,
+    "erofs": 6,
+    "pstore": 6,
+    "configfs": 6,
+    "functionfs": 6
+   }
+  },
+  "cores": {
+   "4": 6
+  },
+  "hw": {
+   "?": 6
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 6
+  },
+  "ro.sf.lcd_density": {
+   "300": 6
+  },
+  "powerd_keys": {
+   "defer_suspend": 1,
+   "suspend_grace": 1,
+   "prevent_screen_saver": 1,
+   "drive_mode_state": 1
+  },
+  "powerd_state": {
+   "Active": 1
+  }
+ },
+ "ksc": {
+  "diagnostics": 1,
+  "memtotal_mb": {
+   "median": 3767,
+   "min": 3767,
+   "max": 3767,
+   "n": 1
+  },
+  "memavail_mb_android_running": {
+   "median": 2693,
+   "min": 2693,
+   "max": 2693,
+   "n": 1
+  },
+  "swap_mb": {
+   "median": 767,
+   "min": 767,
+   "max": 767,
+   "n": 1
+  },
+  "squashfs_mounts": {
+   "median": 14,
+   "min": 14,
+   "max": 14,
+   "n": 1
+  },
+  "emmc_gb": {
+   "median": 58,
+   "min": 58,
+   "max": 58,
+   "n": 1
+  },
+  "mmc_partitions": {
+   "median": 13,
+   "min": 13,
+   "max": 13,
+   "n": 1
+  },
+  "rootfs": {
+   "ext2 (ro)": 1
+  },
+  "fs:/var": {
+   "tmpfs": 1
+  },
+  "fs:/var/local": {
+   "ext4": 1
+  },
+  "fs:/mnt/base-us": {
+   "ext4": 1
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 2
+  },
+  "size:/": {
+   "1.5G": 1
+  },
+  "size:/var": {
+   "128.0M": 1
+  },
+  "size:/var/local": {
+   "973.4M": 1
+  },
+  "size:/mnt/base-us": {
+   "49.9G": 1
+  },
+  "size:/mnt/us": {
+   "49.9G": 2
+  },
+  "fb_geom": {
+   "1986x2648 32bpp": 1
+  },
+  "touch": {
+   "/dev/input/event3 1986x2648": 1
+  },
+  "fl_max": {
+   "24": 1
+  },
+  "warmth": {
+   "yes": 1
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 1,
+    "wlan_drv_gen4m": 1,
+    "wmt_chrdev_wifi": 1,
+    "usb_f_fs": 1,
+    "wmt_drv": 1,
+    "connadp": 1,
+    "btif_drv": 1,
+    "cfg80211": 1,
+    "libcomposite": 1,
+    "configfs": 1,
+    "pt_i2c": 1,
+    "pt": 1,
+    "wacom_i2c": 1,
+    "st_lsm6dso16is_i2c": 1,
+    "st_lsm6dso16is": 1,
+    "opt3001": 1,
+    "falcon": 1,
+    "virtual_sensor_tablet_thermal": 1,
+    "virtual_sensor_cooler_bcct": 1,
+    "virtual_sensor_thermal_sensors": 1,
+    "cfa": 1,
+    "hwtcon": 1,
+    "hwtcon_sub": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 1,
+    "tmpfs": 1,
+    "bdev": 1,
+    "proc": 1,
+    "cgroup": 1,
+    "cgroup2": 1,
+    "cpuset": 1,
+    "devtmpfs": 1,
+    "binfmt_misc": 1,
+    "debugfs": 1,
+    "tracefs": 1,
+    "securityfs": 1,
+    "sockfs": 1,
+    "bpf": 1,
+    "pipefs": 1,
+    "ramfs": 1,
+    "devpts": 1,
+    "ext3": 1,
+    "ext2": 1,
+    "ext4": 1,
+    "squashfs": 1,
+    "vfat": 1,
+    "msdos": 1,
+    "exfat": 1,
+    "fuseblk": 1,
+    "fuse": 1,
+    "fusectl": 1,
+    "virtiofs": 1,
+    "overlay": 1,
+    "incremental-fs": 1,
+    "f2fs": 1,
+    "erofs": 1,
+    "pstore": 1,
+    "configfs": 1,
+    "functionfs": 1
+   }
+  },
+  "cores": {
+   "4": 1
+  },
+  "hw": {
+   "?": 1
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 1
+  },
+  "ro.sf.lcd_density": {
+   "300": 1
+  }
+ },
+ "kt2": {
+  "diagnostics": 3,
+  "memtotal_mb": {
+   "median": 248.0,
+   "min": 248,
+   "max": 248,
+   "n": 2
+  },
+  "size:/mnt/base-us": {
+   "3.0G": 1
+  },
+  "fb_geom": {
+   "600x800 8bpp": 1
+  },
+  "touch": {
+   "/dev/input/event1 600x800": 1
+  }
+ },
+ "kt3": {
+  "diagnostics": 13,
+  "memtotal_mb": {
+   "median": 500,
+   "min": 500,
+   "max": 500,
+   "n": 11
+  },
+  "size:/mnt/base-us": {
+   "3.0G": 2
+  },
+  "fb_geom": {
+   "600x800 8bpp": 2
+  },
+  "touch": {
+   "/dev/input/event0 600x800": 2
+  }
+ },
+ "kt4": {
+  "diagnostics": 15,
+  "memtotal_mb": {
+   "median": 492,
+   "min": 492,
+   "max": 492,
+   "n": 15
+  },
+  "memavail_mb_android_running": {
+   "median": 300,
+   "min": 300,
+   "max": 300,
+   "n": 1
+  },
+  "swap_mb": {
+   "median": 255,
+   "min": 255,
+   "max": 255,
+   "n": 1
+  },
+  "squashfs_mounts": {
+   "median": 15,
+   "min": 15,
+   "max": 15,
+   "n": 1
+  },
+  "mmc_partitions": {
+   "median": 0,
+   "min": 0,
+   "max": 0,
+   "n": 1
+  },
+  "rootfs": {
+   "ext3 (ro)": 1
+  },
+  "fs:/var": {
+   "tmpfs": 1
+  },
+  "fs:/var/local": {
+   "ext3": 1
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 1
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 1
+  },
+  "size:/": {
+   "493.6M": 1
+  },
+  "size:/var": {
+   "64.0M": 1
+  },
+  "size:/var/local": {
+   "86.0M": 1
+  },
+  "size:/mnt/base-us": {
+   "2.8G": 8,
+   "6.1G": 2
+  },
+  "size:/mnt/us": {
+   "2.8G": 1
+  },
+  "fb_geom": {
+   "600x800 8bpp": 10
+  },
+  "touch": {
+   "/dev/input/event2 600x800": 10
+  },
+  "fl_max": {
+   "24": 1
+  },
+  "warmth": {
+   "no": 1
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "binder": 1,
+    "uinput": 1,
+    "bcmdhd": 1,
+    "g_mass_storage": 1,
+    "usb_f_mass_storage": 1,
+    "libcomposite": 1,
+    "configfs": 1,
+    "cyttsp5_i2c": 1,
+    "cyttsp5": 1,
+    "falcon": 1,
+    "mxc_epdc_v2_fb": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 1,
+    "rootfs": 1,
+    "ramfs": 1,
+    "bdev": 1,
+    "proc": 1,
+    "cgroup": 1,
+    "tmpfs": 1,
+    "devtmpfs": 1,
+    "debugfs": 1,
+    "securityfs": 1,
+    "sockfs": 1,
+    "pipefs": 1,
+    "rpc_pipefs": 1,
+    "devpts": 1,
+    "ext3": 1,
+    "ext2": 1,
+    "ext4": 1,
+    "squashfs": 1,
+    "vfat": 1,
+    "nfs": 1,
+    "nfs4": 1,
+    "jffs2": 1,
+    "autofs": 1,
+    "fuseblk": 1,
+    "fuse": 1,
+    "fusectl": 1,
+    "ubifs": 1,
+    "configfs": 1
+   }
+  },
+  "cores": {
+   "1": 1
+  },
+  "hw": {
+   "Freescale i.MX6 SoloLite (Device Tree)": 1
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 1
+  },
+  "ro.sf.lcd_density": {
+   "160": 1
+  }
+ },
+ "kt5": {
+  "diagnostics": 1,
+  "memtotal_mb": {
+   "median": 474,
+   "min": 474,
+   "max": 474,
+   "n": 1
+  }
+ },
+ "kt6": {
+  "diagnostics": 7,
+  "memtotal_mb": {
+   "median": 970,
+   "min": 970,
+   "max": 970,
+   "n": 7
+  },
+  "memavail_mb_android_running": {
+   "median": 502,
+   "min": 415,
+   "max": 522,
+   "n": 3
+  },
+  "swap_mb": {
+   "median": 767,
+   "min": 767,
+   "max": 767,
+   "n": 3
+  },
+  "squashfs_mounts": {
+   "median": 16,
+   "min": 16,
+   "max": 16,
+   "n": 3
+  },
+  "emmc_gb": {
+   "median": 14,
+   "min": 14,
+   "max": 15,
+   "n": 3
+  },
+  "mmc_partitions": {
+   "median": 10,
+   "min": 10,
+   "max": 10,
+   "n": 3
+  },
+  "rootfs": {
+   "ext3 (ro)": 3
+  },
+  "fs:/var": {
+   "tmpfs": 3
+  },
+  "fs:/var/local": {
+   "ext4": 3
+  },
+  "fs:/mnt/base-us": {
+   "ext4": 3
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 3
+  },
+  "size:/": {
+   "752.0M": 3
+  },
+  "size:/var": {
+   "64.0M": 3
+  },
+  "size:/var/local": {
+   "487.2M": 3
+  },
+  "size:/mnt/base-us": {
+   "11.5G": 4,
+   "11.7G": 3
+  },
+  "size:/mnt/us": {
+   "11.5G": 2,
+   "11.7G": 1
+  },
+  "fb_geom": {
+   "1072x1448 8bpp": 7
+  },
+  "touch": {
+   "/dev/input/event1 1072x1448": 7
+  },
+  "fl_max": {
+   "24": 3
+  },
+  "warmth": {
+   "no": 3
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 3,
+    "wlan_drv_gen4m": 3,
+    "wmt_chrdev_wifi": 3,
+    "wmt_drv": 3,
+    "usb_f_fs": 3,
+    "libcomposite": 3,
+    "configfs": 3,
+    "falcon": 3,
+    "hwtcon_v2": 3,
+    "goodix_core": 2,
+    "goodix_ts_i2c": 2,
+    "pt_i2c": 1,
+    "pt": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 3,
+    "rootfs": 3,
+    "ramfs": 3,
+    "bdev": 3,
+    "proc": 3,
+    "cpuset": 3,
+    "cgroup": 3,
+    "cgroup2": 3,
+    "tmpfs": 3,
+    "devtmpfs": 3,
+    "debugfs": 3,
+    "tracefs": 3,
+    "sockfs": 3,
+    "pipefs": 3,
+    "devpts": 3,
+    "ext3": 3,
+    "ext2": 3,
+    "ext4": 3,
+    "squashfs": 3,
+    "vfat": 3,
+    "msdos": 3,
+    "iso9660": 3,
+    "fuseblk": 3,
+    "fuse": 3,
+    "fusectl": 3,
+    "pstore": 3,
+    "selinuxfs": 3,
+    "configfs": 3,
+    "functionfs": 3
+   }
+  },
+  "cores": {
+   "2": 3
+  },
+  "hw": {
+   "MT8110 Bellatrix device": 3
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 3
+  },
+  "ro.sf.lcd_density": {
+   "300": 3
+  }
+ },
+ "kt7": {
+  "diagnostics": 4,
+  "memtotal_mb": {
+   "median": 966.0,
+   "min": 966,
+   "max": 966,
+   "n": 4
+  },
+  "memavail_mb_android_running": {
+   "median": 452.5,
+   "min": 419,
+   "max": 459,
+   "n": 4
+  },
+  "swap_mb": {
+   "median": 767.0,
+   "min": 767,
+   "max": 768,
+   "n": 4
+  },
+  "squashfs_mounts": {
+   "median": 14.0,
+   "min": 12,
+   "max": 14,
+   "n": 4
+  },
+  "emmc_gb": {
+   "median": 29.0,
+   "min": 15,
+   "max": 29,
+   "n": 4
+  },
+  "mmc_partitions": {
+   "median": 10.0,
+   "min": 10,
+   "max": 10,
+   "n": 4
+  },
+  "rootfs": {
+   "ext2 (ro)": 4
+  },
+  "fs:/var": {
+   "tmpfs": 4
+  },
+  "fs:/var/local": {
+   "ext4": 4
+  },
+  "fs:/mnt/base-us": {
+   "ext4": 4
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 7
+  },
+  "size:/": {
+   "1003.1M": 4
+  },
+  "size:/var": {
+   "64.0M": 4
+  },
+  "size:/var/local": {
+   "973.4M": 3,
+   "487.2M": 1
+  },
+  "size:/mnt/base-us": {
+   "25.2G": 3,
+   "11.4G": 1
+  },
+  "size:/mnt/us": {
+   "25.2G": 6,
+   "11.4G": 1
+  },
+  "fb_id": {
+   "hwtcon_v2": 4
+  },
+  "fb_geom": {
+   "1072x1448 8bpp": 4
+  },
+  "fbink": {
+   "Unidentified Kindle device 6HR": 3,
+   "Unidentified Kindle device 6HN": 1
+  },
+  "fl_max": {
+   "24": 4
+  },
+  "warmth": {
+   "no": 4
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 4,
+    "wlan_drv_gen4m": 4,
+    "wmt_chrdev_wifi": 4,
+    "usb_f_fs": 4,
+    "wmt_drv": 4,
+    "libcomposite": 4,
+    "cfg80211": 4,
+    "configfs": 4,
+    "falcon": 4,
+    "hwtcon_v2": 4,
+    "pt_loader": 3,
+    "pt_i2c": 3,
+    "pt": 3,
+    "goodix_core": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 4,
+    "tmpfs": 4,
+    "bdev": 4,
+    "proc": 4,
+    "cgroup": 4,
+    "cgroup2": 4,
+    "cpuset": 4,
+    "devtmpfs": 4,
+    "debugfs": 4,
+    "tracefs": 4,
+    "sockfs": 4,
+    "bpf": 4,
+    "pipefs": 4,
+    "ramfs": 4,
+    "devpts": 4,
+    "ext3": 4,
+    "ext2": 4,
+    "ext4": 4,
+    "squashfs": 4,
+    "vfat": 4,
+    "msdos": 4,
+    "iso9660": 4,
+    "fuseblk": 4,
+    "fuse": 4,
+    "fusectl": 4,
+    "selinuxfs": 4,
+    "pstore": 4,
+    "configfs": 4,
+    "functionfs": 4
+   }
+  },
+  "cores": {
+   "2": 4
+  },
+  "hw": {
+   "Mediatek Cortex-A7 (Device Tree)": 4
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 4
+  },
+  "ro.sf.lcd_density": {
+   "300": 4
+  },
+  "touch": {
+   "/dev/input/event1 1072x1448": 3
+  },
+  "powerd_keys": {
+   "defer_suspend": 3,
+   "suspend_grace": 3,
+   "prevent_screen_saver": 3,
+   "drive_mode_state": 3
+  },
+  "powerd_state": {
+   "Active": 3
+  }
+ },
+ "kv": {
+  "diagnostics": 57,
+  "memtotal_mb": {
+   "median": 502.0,
+   "min": 502,
+   "max": 502,
+   "n": 50
+  },
+  "swap_mb": {
+   "median": 319.0,
+   "min": 255,
+   "max": 383,
+   "n": 4
+  },
+  "squashfs_mounts": {
+   "median": 12.0,
+   "min": 11,
+   "max": 13,
+   "n": 4
+  },
+  "emmc_gb": {
+   "median": 4.0,
+   "min": 4,
+   "max": 4,
+   "n": 4
+  },
+  "mmc_partitions": {
+   "median": 4.0,
+   "min": 4,
+   "max": 4,
+   "n": 4
+  },
+  "rootfs": {
+   "ext3 (ro)": 4
+  },
+  "fs:/var": {
+   "tmpfs": 4
+  },
+  "fs:/var/local": {
+   "ext3": 4
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 4
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 4
+  },
+  "size:/": {
+   "437.4M": 4
+  },
+  "size:/var": {
+   "64.0M": 4
+  },
+  "size:/var/local": {
+   "62.0M": 4
+  },
+  "size:/mnt/base-us": {
+   "3.0G": 39,
+   "3.1G": 2,
+   "27.6G": 2,
+   "56.6G": 2
+  },
+  "size:/mnt/us": {
+   "3.0G": 3,
+   "3.1G": 1
+  },
+  "fb_geom": {
+   "1072x1448 8bpp": 45
+  },
+  "touch": {
+   "/dev/input/event1 1072x1448": 45
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "ath6kl_sdio": 4,
+    "cfg80211": 4,
+    "zram": 4,
+    "binder": 4,
+    "g_file_storage": 4,
+    "arcotg_udc": 4,
+    "fsr_keypad": 4,
+    "drv26xx_haptics": 4,
+    "cyttsp4_mt_b": 4,
+    "cyttsp4_core": 4,
+    "cyttsp4_i2c": 4,
+    "als_max44009": 4,
+    "fuse": 4,
+    "ehci_hcd": 4,
+    "fsl_otg_arc": 4,
+    "mxc_epdc_fb": 4,
+    "mxc_epdc_eink": 4
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 4,
+    "rootfs": 4,
+    "bdev": 4,
+    "proc": 4,
+    "tmpfs": 4,
+    "debugfs": 4,
+    "sockfs": 4,
+    "pipefs": 4,
+    "anon_inodefs": 4,
+    "rpc_pipefs": 4,
+    "devpts": 4,
+    "ext3": 4,
+    "ext2": 4,
+    "cramfs": 4,
+    "squashfs": 4,
+    "ramfs": 4,
+    "vfat": 4,
+    "msdos": 4,
+    "nfs": 4,
+    "fuse": 4,
+    "fuseblk": 4,
+    "fusectl": 4
+   }
+  },
+  "cores": {
+   "1": 4
+  },
+  "hw": {
+   "Freescale i.MX 6SoloLite based Wario Board": 4
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 4
+  },
+  "ro.sf.lcd_density": {
+   "300": 4
+  },
+  "fl_max": {
+   "24": 3
+  },
+  "warmth": {
+   "no": 3
+  }
+ },
+ "oa1": {
+  "diagnostics": 29,
+  "memtotal_mb": {
+   "median": 498.0,
+   "min": 498,
+   "max": 498,
+   "n": 28
+  },
+  "swap_mb": {
+   "median": 255,
+   "min": 255,
+   "max": 255,
+   "n": 1
+  },
+  "squashfs_mounts": {
+   "median": 13,
+   "min": 13,
+   "max": 13,
+   "n": 1
+  },
+  "emmc_gb": {
+   "median": 4,
+   "min": 4,
+   "max": 4,
+   "n": 1
+  },
+  "mmc_partitions": {
+   "median": 4,
+   "min": 4,
+   "max": 4,
+   "n": 1
+  },
+  "rootfs": {
+   "ext3 (rw)": 1
+  },
+  "fs:/var": {
+   "tmpfs": 1
+  },
+  "fs:/var/local": {
+   "ext3": 1
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 1
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 1
+  },
+  "size:/": {
+   "437.4M": 1
+  },
+  "size:/var": {
+   "64.0M": 1
+  },
+  "size:/var/local": {
+   "60.0M": 1
+  },
+  "size:/mnt/us": {
+   "2.8G": 1
+  },
+  "size:/mnt/base-us": {
+   "2.8G": 26
+  },
+  "fb_geom": {
+   "1072x1448 8bpp": 25
+  },
+  "touch": {
+   "/dev/input/event3 1072x1448": 25
+  },
+  "fl_max": {
+   "24": 1
+  },
+  "warmth": {
+   "no": 1
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "zram": 1,
+    "binder": 1,
+    "dhd": 1,
+    "g_file_storage": 1,
+    "arcotg_udc": 1,
+    "gpiokey_pgturn": 1,
+    "gpiokey": 1,
+    "cyttsp4_mt_b": 1,
+    "cyttsp4_core": 1,
+    "cyttsp4_i2c": 1,
+    "bma2x2": 1,
+    "bstclass": 1,
+    "bma2x2_wario": 1,
+    "falcon": 1,
+    "fuse": 1,
+    "ehci_hcd": 1,
+    "fsl_otg_arc": 1,
+    "soda_device": 1,
+    "mxc_epdc_fb": 1,
+    "mxc_epdc_eink": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 1,
+    "rootfs": 1,
+    "bdev": 1,
+    "proc": 1,
+    "tmpfs": 1,
+    "debugfs": 1,
+    "sockfs": 1,
+    "pipefs": 1,
+    "anon_inodefs": 1,
+    "rpc_pipefs": 1,
+    "devpts": 1,
+    "ext3": 1,
+    "ext2": 1,
+    "cramfs": 1,
+    "squashfs": 1,
+    "ramfs": 1,
+    "vfat": 1,
+    "msdos": 1,
+    "nfs": 1,
+    "fuse": 1,
+    "fuseblk": 1,
+    "fusectl": 1
+   }
+  },
+  "cores": {
+   "1": 1
+  },
+  "hw": {
+   "Freescale i.MX 6SoloLite based Wario Board": 1
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 1
+  },
+  "ro.sf.lcd_density": {
+   "300": 1
+  }
+ },
+ "oa2": {
+  "diagnostics": 37,
+  "memtotal_mb": {
+   "median": 482.0,
+   "min": 482,
+   "max": 482,
+   "n": 34
+  },
+  "memavail_mb_android_running": {
+   "median": 251,
+   "min": 122,
+   "max": 283,
+   "n": 9
+  },
+  "swap_mb": {
+   "median": 255,
+   "min": 255,
+   "max": 383,
+   "n": 9
+  },
+  "squashfs_mounts": {
+   "median": 15,
+   "min": 11,
+   "max": 17,
+   "n": 9
+  },
+  "mmc_partitions": {
+   "median": 0,
+   "min": 0,
+   "max": 0,
+   "n": 9
+  },
+  "rootfs": {
+   "ext3 (ro)": 9
+  },
+  "fs:/var": {
+   "tmpfs": 9
+  },
+  "fs:/var/local": {
+   "ext3": 9
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 9
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 9
+  },
+  "size:/": {
+   "493.6M": 9
+  },
+  "size:/var": {
+   "64.0M": 9
+  },
+  "size:/var/local": {
+   "975.9M": 6,
+   "231.9M": 2,
+   "239.9M": 1
+  },
+  "size:/mnt/us": {
+   "27.3G": 6,
+   "6.2G": 2,
+   "6.1G": 1
+  },
+  "size:/mnt/base-us": {
+   "27.3G": 10,
+   "6.2G": 6,
+   "6.1G": 1
+  },
+  "fb_geom": {
+   "1264x1680 8bpp": 16
+  },
+  "touch": {
+   "/dev/input/event9 1264x1680": 14,
+   "/dev/input/event8 1264x1680": 2
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "binder": 9,
+    "uinput": 9,
+    "bcmdhd": 9,
+    "g_mass_storage": 9,
+    "usb_f_mass_storage": 9,
+    "libcomposite": 9,
+    "configfs": 9,
+    "cyttsp5_i2c": 9,
+    "bma2x2": 9,
+    "bstclass": 9,
+    "als1_max44009": 9,
+    "als_max44009": 9,
+    "falcon": 9,
+    "mxc_epdc_v2_fb": 9,
+    "zram": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 9,
+    "rootfs": 9,
+    "ramfs": 9,
+    "bdev": 9,
+    "proc": 9,
+    "cgroup": 9,
+    "tmpfs": 9,
+    "devtmpfs": 9,
+    "debugfs": 9,
+    "securityfs": 9,
+    "sockfs": 9,
+    "pipefs": 9,
+    "rpc_pipefs": 9,
+    "devpts": 9,
+    "ext3": 9,
+    "ext2": 9,
+    "ext4": 9,
+    "cramfs": 9,
+    "squashfs": 9,
+    "vfat": 9,
+    "nfs": 9,
+    "nfs4": 9,
+    "jffs2": 9,
+    "autofs": 9,
+    "fuseblk": 9,
+    "fuse": 9,
+    "fusectl": 9,
+    "pstore": 9,
+    "ubifs": 9,
+    "configfs": 9
+   }
+  },
+  "cores": {
+   "2": 9
+  },
+  "hw": {
+   "Freescale i.MX7 Dual (Device Tree)": 9
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 9
+  },
+  "ro.sf.lcd_density": {
+   "300": 9
+  },
+  "warmth": {
+   "no": 6,
+   "yes": 2
+  },
+  "fl_max": {
+   "24": 6
+  }
+ },
+ "pw2": {
+  "diagnostics": 12,
+  "memtotal_mb": {
+   "median": 248.0,
+   "min": 248,
+   "max": 248,
+   "n": 12
+  },
+  "swap_mb": {
+   "median": 255,
+   "min": 255,
+   "max": 255,
+   "n": 1
+  },
+  "squashfs_mounts": {
+   "median": 12,
+   "min": 12,
+   "max": 12,
+   "n": 1
+  },
+  "emmc_gb": {
+   "median": 2,
+   "min": 2,
+   "max": 2,
+   "n": 1
+  },
+  "mmc_partitions": {
+   "median": 4,
+   "min": 4,
+   "max": 4,
+   "n": 1
+  },
+  "rootfs": {
+   "ext3 (ro)": 1
+  },
+  "fs:/var": {
+   "tmpfs": 1
+  },
+  "fs:/var/local": {
+   "ext3": 1
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 1
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 1
+  },
+  "size:/": {
+   "348.1M": 1
+  },
+  "size:/var": {
+   "32.0M": 1
+  },
+  "size:/var/local": {
+   "62.0M": 1
+  },
+  "size:/mnt/us": {
+   "1.3G": 1
+  },
+  "size:/mnt/base-us": {
+   "3.1G": 6,
+   "3.2G": 3,
+   "1.3G": 1
+  },
+  "fb_geom": {
+   "758x1024 8bpp": 10
+  },
+  "touch": {
+   "/dev/input/event1 758x1024": 10
+  },
+  "fl_max": {
+   "25": 1
+  },
+  "warmth": {
+   "no": 1
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "ath6kl_sdio": 1,
+    "cfg80211": 1,
+    "zram": 1,
+    "binder": 1,
+    "g_file_storage": 1,
+    "arcotg_udc": 1,
+    "cyttsp4_mt_b": 1,
+    "cyttsp4_core": 1,
+    "cyttsp4_i2c": 1,
+    "fuse": 1,
+    "ehci_hcd": 1,
+    "fsl_otg_arc": 1,
+    "mxc_epdc_fb": 1,
+    "mxc_epdc_eink": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 1,
+    "rootfs": 1,
+    "bdev": 1,
+    "proc": 1,
+    "tmpfs": 1,
+    "debugfs": 1,
+    "sockfs": 1,
+    "pipefs": 1,
+    "anon_inodefs": 1,
+    "rpc_pipefs": 1,
+    "devpts": 1,
+    "ext3": 1,
+    "ext2": 1,
+    "cramfs": 1,
+    "squashfs": 1,
+    "ramfs": 1,
+    "vfat": 1,
+    "msdos": 1,
+    "nfs": 1,
+    "fuse": 1,
+    "fuseblk": 1,
+    "fusectl": 1
+   }
+  },
+  "cores": {
+   "1": 1
+  },
+  "hw": {
+   "Freescale i.MX 6SoloLite based Wario Board": 1
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 1
+  },
+  "ro.sf.lcd_density": {
+   "213": 1
+  }
+ },
+ "pw3": {
+  "diagnostics": 93,
+  "memtotal_mb": {
+   "median": 502.0,
+   "min": 502,
+   "max": 502,
+   "n": 72
+  },
+  "swap_mb": {
+   "median": 383,
+   "min": 255,
+   "max": 383,
+   "n": 5
+  },
+  "squashfs_mounts": {
+   "median": 13,
+   "min": 11,
+   "max": 13,
+   "n": 5
+  },
+  "emmc_gb": {
+   "median": 4,
+   "min": 4,
+   "max": 4,
+   "n": 5
+  },
+  "mmc_partitions": {
+   "median": 4,
+   "min": 4,
+   "max": 4,
+   "n": 5
+  },
+  "size:/mnt/base-us": {
+   "3.0G": 42,
+   "27.6G": 10,
+   "3.1G": 2
+  },
+  "fb_geom": {
+   "1072x1448 8bpp": 47,
+   "1448x1072 8bpp": 4
+  },
+  "touch": {
+   "/dev/input/event1 1072x1448": 51
+  },
+  "rootfs": {
+   "ext3 (ro)": 3,
+   "ext3 (rw)": 2
+  },
+  "fs:/var": {
+   "tmpfs": 5
+  },
+  "fs:/var/local": {
+   "ext3": 5
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 5
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 5
+  },
+  "size:/": {
+   "437.4M": 5
+  },
+  "size:/var": {
+   "64.0M": 4,
+   "32.0M": 1
+  },
+  "size:/var/local": {
+   "62.0M": 3,
+   "60.0M": 2
+  },
+  "size:/mnt/us": {
+   "3.0G": 5
+  },
+  "fl_max": {
+   "25": 5
+  },
+  "warmth": {
+   "no": 5
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "zram": 5,
+    "binder": 5,
+    "ath6kl_sdio": 5,
+    "cfg80211": 5,
+    "g_file_storage": 5,
+    "arcotg_udc": 5,
+    "cyttsp4_mt_b": 5,
+    "cyttsp4_core": 5,
+    "cyttsp4_i2c": 5,
+    "fuse": 5,
+    "ehci_hcd": 5,
+    "fsl_otg_arc": 5,
+    "mxc_epdc_fb": 5,
+    "mxc_epdc_eink": 5
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 5,
+    "rootfs": 5,
+    "bdev": 5,
+    "proc": 5,
+    "tmpfs": 5,
+    "debugfs": 5,
+    "sockfs": 5,
+    "pipefs": 5,
+    "anon_inodefs": 5,
+    "rpc_pipefs": 5,
+    "devpts": 5,
+    "ext3": 5,
+    "ext2": 5,
+    "cramfs": 5,
+    "squashfs": 5,
+    "ramfs": 5,
+    "vfat": 5,
+    "msdos": 5,
+    "nfs": 5,
+    "fuse": 5,
+    "fuseblk": 5,
+    "fusectl": 5
+   }
+  },
+  "cores": {
+   "1": 5
+  },
+  "hw": {
+   "Freescale i.MX 6SoloLite based Wario Board": 5
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 5
+  },
+  "ro.sf.lcd_density": {
+   "300": 5
+  },
+  "powerd_keys": {
+   "defer_suspend": 3,
+   "suspend_grace": 3,
+   "prevent_screen_saver": 3,
+   "drive_mode_state": 3
+  },
+  "powerd_state": {
+   "Active": 3
+  }
+ },
+ "pw4": {
+  "diagnostics": 90,
+  "memtotal_mb": {
+   "median": 490.0,
+   "min": 490,
+   "max": 490,
+   "n": 84
+  },
+  "memavail_mb_android_running": {
+   "median": 258.5,
+   "min": 120,
+   "max": 294,
+   "n": 44
+  },
+  "swap_mb": {
+   "median": 255.0,
+   "min": 255,
+   "max": 383,
+   "n": 44
+  },
+  "squashfs_mounts": {
+   "median": 16.0,
+   "min": 7,
+   "max": 39,
+   "n": 44
+  },
+  "mmc_partitions": {
+   "median": 0.0,
+   "min": 0,
+   "max": 0,
+   "n": 44
+  },
+  "rootfs": {
+   "ext3 (ro)": 44
+  },
+  "fs:/var": {
+   "tmpfs": 44
+  },
+  "fs:/var/local": {
+   "ext3": 44
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 44
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 44
+  },
+  "size:/": {
+   "493.6M": 44
+  },
+  "size:/var": {
+   "64.0M": 44
+  },
+  "size:/var/local": {
+   "231.9M": 23,
+   "239.9M": 12,
+   "975.9M": 8,
+   "487.9M": 1
+  },
+  "size:/mnt/us": {
+   "6.2G": 29,
+   "27.3G": 8,
+   "6.1G": 6,
+   "6.3G": 1
+  },
+  "size:/mnt/base-us": {
+   "6.2G": 46,
+   "27.3G": 9,
+   "6.1G": 8,
+   "6.3G": 1
+  },
+  "fb_geom": {
+   "1072x1448 8bpp": 64
+  },
+  "touch": {
+   "/dev/input/event2 1072x1448": 64
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "bcmdhd": 44,
+    "binder": 44,
+    "uinput": 44,
+    "libcomposite": 44,
+    "configfs": 44,
+    "gt9xx_ts": 44,
+    "falcon": 44,
+    "mxc_epdc_v2_fb": 44,
+    "g_mass_storage": 43,
+    "usb_f_mass_storage": 43,
+    "zram": 2,
+    "usb_f_ecm": 1,
+    "g_ether": 1,
+    "usb_f_rndis": 1,
+    "u_ether": 1
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 44,
+    "rootfs": 44,
+    "ramfs": 44,
+    "bdev": 44,
+    "proc": 44,
+    "cgroup": 44,
+    "tmpfs": 44,
+    "devtmpfs": 44,
+    "debugfs": 44,
+    "securityfs": 44,
+    "sockfs": 44,
+    "pipefs": 44,
+    "rpc_pipefs": 44,
+    "devpts": 44,
+    "ext3": 44,
+    "ext2": 44,
+    "ext4": 44,
+    "cramfs": 44,
+    "squashfs": 44,
+    "vfat": 44,
+    "nfs": 44,
+    "nfs4": 44,
+    "jffs2": 44,
+    "autofs": 44,
+    "fuseblk": 44,
+    "fuse": 44,
+    "fusectl": 44,
+    "ubifs": 44,
+    "configfs": 44
+   }
+  },
+  "cores": {
+   "1": 44
+  },
+  "hw": {
+   "Freescale i.MX6 SoloLite (Device Tree)": 44
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 44
+  },
+  "ro.sf.lcd_density": {
+   "300": 44
+  },
+  "fl_max": {
+   "24": 26
+  },
+  "warmth": {
+   "no": 26
+  }
+ },
+ "pw5": {
+  "diagnostics": 27,
+  "memtotal_mb": {
+   "median": 474.0,
+   "min": 474,
+   "max": 474,
+   "n": 26
+  },
+  "memavail_mb_android_running": {
+   "median": 235.5,
+   "min": 210,
+   "max": 294,
+   "n": 6
+  },
+  "swap_mb": {
+   "median": 383.0,
+   "min": 383,
+   "max": 383,
+   "n": 6
+  },
+  "squashfs_mounts": {
+   "median": 18.0,
+   "min": 16,
+   "max": 19,
+   "n": 6
+  },
+  "emmc_gb": {
+   "median": 7.0,
+   "min": 7,
+   "max": 7,
+   "n": 6
+  },
+  "mmc_partitions": {
+   "median": 10.0,
+   "min": 10,
+   "max": 10,
+   "n": 6
+  },
+  "rootfs": {
+   "ext3 (ro)": 6
+  },
+  "fs:/var": {
+   "tmpfs": 6
+  },
+  "fs:/var/local": {
+   "ext3": 6
+  },
+  "fs:/mnt/base-us": {
+   "vfat": 6
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 6
+  },
+  "size:/": {
+   "493.6M": 6
+  },
+  "size:/var": {
+   "64.0M": 6
+  },
+  "size:/var/local": {
+   "229.9M": 5,
+   "239.9M": 1
+  },
+  "size:/mnt/base-us": {
+   "6.2G": 17,
+   "27.3G": 3
+  },
+  "size:/mnt/us": {
+   "6.2G": 6
+  },
+  "fb_geom": {
+   "1236x1648 8bpp": 20
+  },
+  "touch": {
+   "/dev/input/event1 1236x1648": 20
+  },
+  "fl_max": {
+   "24": 6
+  },
+  "warmth": {
+   "yes": 6
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 6,
+    "wlan_drv_gen4m": 6,
+    "wmt_chrdev_wifi": 6,
+    "wmt_drv": 6,
+    "g_mass_storage": 6,
+    "usb_f_mass_storage": 6,
+    "libcomposite": 6,
+    "configfs": 6,
+    "pt_i2c": 6,
+    "pt": 6,
+    "opt3001": 6,
+    "falcon": 6,
+    "hwtcon_v2": 6
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 6,
+    "rootfs": 6,
+    "ramfs": 6,
+    "bdev": 6,
+    "proc": 6,
+    "cpuset": 6,
+    "cgroup": 6,
+    "cgroup2": 6,
+    "tmpfs": 6,
+    "devtmpfs": 6,
+    "debugfs": 6,
+    "tracefs": 6,
+    "sockfs": 6,
+    "pipefs": 6,
+    "devpts": 6,
+    "ext3": 6,
+    "ext2": 6,
+    "ext4": 6,
+    "squashfs": 6,
+    "vfat": 6,
+    "msdos": 6,
+    "iso9660": 6,
+    "fuseblk": 6,
+    "fuse": 6,
+    "fusectl": 6,
+    "pstore": 6,
+    "selinuxfs": 6,
+    "configfs": 6
+   }
+  },
+  "cores": {
+   "2": 6
+  },
+  "hw": {
+   "MT8110 Bellatrix device": 6
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 6
+  },
+  "ro.sf.lcd_density": {
+   "300": 6
+  },
+  "powerd_keys": {
+   "defer_suspend": 2,
+   "suspend_grace": 2,
+   "prevent_screen_saver": 2,
+   "drive_mode_state": 2
+  },
+  "powerd_state": {
+   "Active": 2
+  }
+ },
+ "pw6": {
+  "diagnostics": 13,
+  "memtotal_mb": {
+   "median": 956,
+   "min": 956,
+   "max": 956,
+   "n": 13
+  },
+  "memavail_mb_android_running": {
+   "median": 404.5,
+   "min": 347,
+   "max": 491,
+   "n": 6
+  },
+  "swap_mb": {
+   "median": 767.0,
+   "min": 767,
+   "max": 767,
+   "n": 6
+  },
+  "squashfs_mounts": {
+   "median": 13.0,
+   "min": 13,
+   "max": 15,
+   "n": 6
+  },
+  "emmc_gb": {
+   "median": 29.0,
+   "min": 29,
+   "max": 29,
+   "n": 6
+  },
+  "mmc_partitions": {
+   "median": 10.0,
+   "min": 10,
+   "max": 10,
+   "n": 6
+  },
+  "rootfs": {
+   "ext3 (ro)": 6
+  },
+  "fs:/var": {
+   "tmpfs": 6
+  },
+  "fs:/var/local": {
+   "ext4": 6
+  },
+  "fs:/mnt/base-us": {
+   "ext4": 6
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 6
+  },
+  "size:/": {
+   "748.2M": 6
+  },
+  "size:/var": {
+   "64.0M": 6
+  },
+  "size:/var/local": {
+   "973.4M": 6
+  },
+  "size:/mnt/base-us": {
+   "25.5G": 9,
+   "11.5G": 2,
+   "11.7G": 1
+  },
+  "size:/mnt/us": {
+   "25.5G": 6
+  },
+  "fb_geom": {
+   "1272x1696 8bpp": 12
+  },
+  "touch": {
+   "/dev/input/event1 1272x1696": 12
+  },
+  "warmth": {
+   "no": 6
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 6,
+    "wlan_drv_gen4m": 6,
+    "wmt_chrdev_wifi": 6,
+    "wmt_drv": 6,
+    "usb_f_fs": 6,
+    "cfg80211": 6,
+    "libcomposite": 6,
+    "configfs": 6,
+    "pt_i2c": 6,
+    "pt": 6,
+    "st_lis2du12_i2c": 6,
+    "st_lis2du12": 6,
+    "kfifo_buf": 6,
+    "opt3001": 6,
+    "falcon": 6,
+    "hwtcon_v2": 6
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 6,
+    "tmpfs": 6,
+    "bdev": 6,
+    "proc": 6,
+    "cgroup": 6,
+    "cgroup2": 6,
+    "cpuset": 6,
+    "devtmpfs": 6,
+    "debugfs": 6,
+    "tracefs": 6,
+    "sockfs": 6,
+    "bpf": 6,
+    "pipefs": 6,
+    "ramfs": 6,
+    "devpts": 6,
+    "ext3": 6,
+    "ext2": 6,
+    "ext4": 6,
+    "squashfs": 6,
+    "vfat": 6,
+    "msdos": 6,
+    "iso9660": 6,
+    "fuseblk": 6,
+    "fuse": 6,
+    "fusectl": 6,
+    "selinuxfs": 6,
+    "pstore": 6,
+    "configfs": 6,
+    "functionfs": 6
+   }
+  },
+  "cores": {
+   "2": 6
+  },
+  "hw": {
+   "Mediatek Cortex-A7 (Device Tree)": 6
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 6
+  },
+  "ro.sf.lcd_density": {
+   "300": 6
+  },
+  "powerd_keys": {
+   "defer_suspend": 5,
+   "suspend_grace": 5,
+   "prevent_screen_saver": 5,
+   "drive_mode_state": 5
+  },
+  "powerd_state": {
+   "Active": 5
+  }
+ },
+ "pw7": {
+  "diagnostics": 7,
+  "memtotal_mb": {
+   "median": 956,
+   "min": 956,
+   "max": 956,
+   "n": 7
+  },
+  "memavail_mb_android_running": {
+   "median": 325.5,
+   "min": 305,
+   "max": 539,
+   "n": 6
+  },
+  "swap_mb": {
+   "median": 768.0,
+   "min": 768,
+   "max": 768,
+   "n": 6
+  },
+  "squashfs_mounts": {
+   "median": 15.0,
+   "min": 14,
+   "max": 16,
+   "n": 6
+  },
+  "emmc_gb": {
+   "median": 29.0,
+   "min": 29,
+   "max": 29,
+   "n": 6
+  },
+  "mmc_partitions": {
+   "median": 10.0,
+   "min": 10,
+   "max": 10,
+   "n": 6
+  },
+  "size:/mnt/base-us": {
+   "25.0G": 6,
+   "25.5G": 1
+  },
+  "fb_geom": {
+   "1272x1696 8bpp": 6
+  },
+  "touch": {
+   "/dev/input/event3 1272x1696": 6,
+   "/dev/input/event1 1272x1696": 1
+  },
+  "rootfs": {
+   "ext2 (ro)": 6
+  },
+  "fs:/var": {
+   "tmpfs": 6
+  },
+  "fs:/var/local": {
+   "ext4": 6
+  },
+  "fs:/mnt/base-us": {
+   "ext4": 6
+  },
+  "fs:/mnt/us": {
+   "fuse.fsp": 10
+  },
+  "size:/": {
+   "1.2G": 6
+  },
+  "size:/var": {
+   "64.0M": 6
+  },
+  "size:/var/local": {
+   "973.4M": 6
+  },
+  "size:/mnt/us": {
+   "25.0G": 10
+  },
+  "fb_id": {
+   "hwtcon_v2": 5
+  },
+  "fbink": {
+   "Unidentified Kindle device 65P": 3,
+   "Unidentified Kindle device 5R4": 2
+  },
+  "powerd_keys": {
+   "defer_suspend": 4,
+   "suspend_grace": 4,
+   "prevent_screen_saver": 4,
+   "drive_mode_state": 4
+  },
+  "powerd_state": {
+   "Active": 4
+  },
+  "warmth": {
+   "no": 4,
+   "yes": 2
+  },
+  "modules": {
+   "n_reports": 1,
+   "items": {
+    "wmt_cdev_bt": 6,
+    "wlan_drv_gen4m": 6,
+    "wmt_chrdev_wifi": 6,
+    "usb_f_fs": 6,
+    "wmt_drv": 6,
+    "cfg80211": 6,
+    "libcomposite": 6,
+    "configfs": 6,
+    "st_lis2du12_i2c": 6,
+    "st_lis2du12": 6,
+    "kfifo_buf": 6,
+    "opt3001": 6,
+    "falcon": 6,
+    "hwtcon_v2": 6,
+    "focaltech_tp": 4,
+    "pt_i2c": 2,
+    "pt": 2
+   }
+  },
+  "filesystems": {
+   "n_reports": 1,
+   "items": {
+    "sysfs": 6,
+    "tmpfs": 6,
+    "bdev": 6,
+    "proc": 6,
+    "cgroup": 6,
+    "cgroup2": 6,
+    "cpuset": 6,
+    "devtmpfs": 6,
+    "debugfs": 6,
+    "tracefs": 6,
+    "sockfs": 6,
+    "bpf": 6,
+    "pipefs": 6,
+    "ramfs": 6,
+    "devpts": 6,
+    "ext3": 6,
+    "ext2": 6,
+    "ext4": 6,
+    "squashfs": 6,
+    "vfat": 6,
+    "msdos": 6,
+    "iso9660": 6,
+    "fuseblk": 6,
+    "fuse": 6,
+    "fusectl": 6,
+    "selinuxfs": 6,
+    "pstore": 6,
+    "configfs": 6,
+    "functionfs": 6
+   }
+  },
+  "cores": {
+   "2": 6
+  },
+  "hw": {
+   "Mediatek Cortex-A7 (Device Tree)": 6
+  },
+  "ro.product.cpu.abi": {
+   "armeabi-v7a": 6
+  },
+  "ro.sf.lcd_density": {
+   "300": 6
+  },
+  "fl_max": {
+   "24": 2
+  }
+ }
+}

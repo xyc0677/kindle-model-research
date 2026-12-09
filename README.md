@@ -16,6 +16,11 @@
 | [lessons.md](lessons.md) | 在老 Kindle 上跑 Android 踩过的坑：内核、内存、冷启动、屏保电源、墨水屏、模拟器 |
 | [ux-findings.md](ux-findings.md) | 用户诊断的聚合统计：各机型开机耗时、应用死掉的原因、同一机型为什么有人觉得卡有人不觉得 |
 | [emulator.md](emulator.md) | 用 QEMU 模拟器测全部机型的做法：模板机、看门狗、并行、截屏、点按 |
+| [memory-storage.md](memory-storage.md) | 各机型内存和存储：MemTotal、Android 运行时还剩多少、只读根分区、/var、/var/local、/mnt/us 的文件系统和大小 |
+| [display-input.md](display-input.md) | 各机型屏幕、触摸、传感器和 Wi-Fi 驱动：帧缓冲、驱动模块、触摸设备节点和坐标范围、背光、FBInk 认不出的新机型 |
+| [powerd-lipc.md](powerd-lipc.md) | 电源服务和 lipc 实用手册：常用属性和事件、powerd 状态、超时和屏保的坑 |
+| [data/](data/README.md) | 原始数据：28 份内核配置、26 组 4.1 内核符号 CRC 表（拿来给 PW4 / KT4 / Oasis 2/3 编模块）、414 个固件的索引、诊断聚合值 |
+| [tools/](tools/README.md) | 工具源码（MIT）：从固件内核里提取配置和符号、读写模块 CRC、比对结构体偏移、binder 自检 |
 
 ### 几个最有用的结论
 
@@ -27,10 +32,10 @@
 
 ### 说明
 
-- 只有文档，不含任何亚马逊固件、系统盘或内核文件。内核源码来自亚马逊公开的 GPL 包，模拟器用的是开源的 [katadelos/eink-emulator](https://github.com/katadelos/eink-emulator)。
+- 不含任何亚马逊固件、系统盘或内核二进制文件；内核配置和符号 CRC 是从固件里提取的事实数据。内核源码来自亚马逊公开的 GPL 包，模拟器用的是开源的 [katadelos/eink-emulator](https://github.com/katadelos/eink-emulator)。
 - 统计数据只公开聚合结果，不含任何用户的原始日志、设备序列号或网络信息。
 - 与亚马逊无关。越狱和在 Kindle 上运行第三方系统有风险，请自行判断。
-- 文档按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 共享，转载请注明出处。欢迎提 issue 补充你手上机型的数据。
+- 文档和数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 共享，`tools/` 里的代码按 [MIT](tools/LICENSE)，转载请注明出处。欢迎提 issue 补充你手上机型的数据。
 
 ---
 
@@ -46,6 +51,11 @@ While porting Android 7.1 to jailbroken Kindles ([VeraDroid](https://github.com/
 | [lessons.en.md](lessons.en.md) | Lessons from running Android on old Kindles: kernel, memory, cold start, screensaver power, e-ink, emulator |
 | [ux-findings.en.md](ux-findings.en.md) | Aggregated field statistics: boot times by model, why apps die, why the same model feels slow to some users and fine to others |
 | [emulator.en.md](emulator.en.md) | How we test every model in QEMU: templates, watchdog, parallel runs, screenshots, taps |
+| [memory-storage.en.md](memory-storage.en.md) | Memory and storage by model: MemTotal, what's left with Android running, read-only root, /var, /var/local, /mnt/us filesystem and size |
+| [display-input.en.md](display-input.en.md) | Display, touch, sensors and Wi-Fi drivers by model: framebuffer, driver modules, touch device node and range, front light, newer models FBInk doesn't recognise |
+| [powerd-lipc.en.md](powerd-lipc.en.md) | powerd and lipc reference: common properties and events, powerd states, timeout and screensaver pitfalls |
+| [data/](data/README.md) | Raw data: 28 kernel configs, 26 sets of 4.1 kernel symbol CRCs (for building modules for PW4 / KT4 / Oasis 2/3), an index of 414 firmware releases, field aggregates |
+| [tools/](tools/README.md) | Tool sources (MIT): extract configs and symbols from firmware kernels, read/write module CRCs, compare struct offsets, binder self-test |
 
 ### Key findings
 
@@ -57,7 +67,7 @@ While porting Android 7.1 to jailbroken Kindles ([VeraDroid](https://github.com/
 
 ### Notes
 
-- Documentation only — no Amazon firmware, system images or kernel binaries. Kernel sources are Amazon's public GPL packages; the emulator is the open-source [katadelos/eink-emulator](https://github.com/katadelos/eink-emulator).
+- No Amazon firmware, system images or kernel binaries; kernel configs and symbol CRCs are factual data extracted from the firmware. Kernel sources are Amazon's public GPL packages; the emulator is the open-source [katadelos/eink-emulator](https://github.com/katadelos/eink-emulator).
 - Statistics are published only in aggregate: no raw user logs, device serials or network details.
 - Not affiliated with Amazon. Jailbreaking and running third-party software on a Kindle is at your own risk.
-- Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Issues with data from your own model are welcome.
+- Documents and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); code in `tools/` under [MIT](tools/LICENSE). Issues with data from your own model are welcome.

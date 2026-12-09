@@ -1,4 +1,6 @@
-Documentation in this repository is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Documentation and data in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 https://creativecommons.org/licenses/by/4.0/legalcode
 
-本仓库的文档按 CC BY 4.0（署名 4.0 国际）许可共享。
+Code in tools/ is licensed under the MIT License (see tools/LICENSE).
+
+本仓库的文档和数据按 CC BY 4.0（署名 4.0 国际）许可共享；tools/ 目录里的代码按 MIT 许可。
