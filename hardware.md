@@ -16,7 +16,7 @@
 | KT4 | jaeger | i.MX6 SLL | 1 | 480 MB* | 4.1.15 | 600 | Cypress TrueTouch (cyttsp5) | Broadcom (bcmdhd) | 5.18.1.1.1 |
 | Oasis 2 | zelda | i.MX7 Dual | 2 | 480 MB* | 4.1.15 | 1264 | Cypress TrueTouch (cyttsp5) | Broadcom (bcmdhd) | 5.16.2.1.1 |
 | Oasis 3 | stinger | i.MX7 Dual | 2 | 480 MB* | 4.1.15 | 1264 | Cypress TrueTouch (cyttsp5) | Broadcom (bcmdhd) | 5.18.2.1.1 |
-| PW5 | malbec | MediaTek MT8110 (bellatrix) | — | 480 MB* | 4.9.77 | 1236 | — | — | — |
+| PW5 | malbec | MediaTek MT8110 (bellatrix) | — | 480 MB* | 4.9.77 | 1236 | Parade TrueTouch TT7000 (pt_mt) | — | — |
 | KT5 (2022) | cava | MediaTek MT8110 (bellatrix) | — | 480 MB* | 4.9.77 | 1072 | — | — | — |
 | KT6 (2024) | rossini | MediaTek MT8110 (bellatrix) | — | 960 MB* | 4.9.77 | 1072 | — | — | — |
 | Scribe 1 | barolo | MediaTek MT8113 (bellatrix3) | — | 1 GB† | 4.9.77 | — | — | — | — |
